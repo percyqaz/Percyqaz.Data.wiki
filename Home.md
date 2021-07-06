@@ -1,1 +1,1 @@
-Welcome to the Percyqaz.Json wiki!
+## [Click here](https://github.com/percyqaz/Percyqaz.Json/wiki/1.-Getting-Started)
